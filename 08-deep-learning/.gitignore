@@ -1,0 +1,9 @@
+cat > .gitignore << 'EOF'
+.venv/
+data/
+data.zip
+runs/
+__pycache__/
+*.pyc
+train.log
+EOF
